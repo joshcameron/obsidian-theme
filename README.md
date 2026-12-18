@@ -1,3 +1,5 @@
+> **Archived.** Moved to the private repo `joshcameron/.dotfiles`, folder `obsidian/`.
+
 This is a sample theme for Obsidian ([https://obsidian.md](https://obsidian.md/)).
 
 ## First Time publishing a theme?
