@@ -1,0 +1,20 @@
+/* PROTOTYPE for gh issue 3 (obsidian-theme). Throwaway. Do not commit.
+ * Option C, both modes. Uses CSS relative colour syntax (Chrome 119+, Safari 18+).
+ *   dark page  = --bg1 lightened 3%;  light page = --bg1 (white)
+ *   rows  = page darkened 2.5%
+ *   inset = page darkened 5%  (code, table header, alternate rows)
+ * Turn on only ONE PROTOTYPE-inset-* snippet at a time.
+ * Teal dark example: uncomment the line in body.theme-dark. */
+body.theme-dark {
+	/* --base-h: 180; --base-s: 100%; --base-l: 17%; */
+	--background-primary: hsl(from var(--bg1) h s calc(l + 3));
+}
+body.theme-dark,
+body.theme-light {
+	--proto-row: hsl(from var(--background-primary) h s calc(l - 2.5));
+	--proto-inset: hsl(from var(--background-primary) h s calc(l - 5));
+	--code-background: var(--proto-inset);
+	--table-background: var(--proto-row);
+	--table-header-background: var(--proto-inset);
+	--table-row-alt-background: var(--proto-inset);
+}
