@@ -49,6 +49,13 @@ for (const [mode, page] of [["theme-dark", 18], ["theme-light", 100]]) {
   near(`${mode} page`, L(mode, "page"), page);
   const p = L(mode, "page");
   near(`${mode} code`, L(mode, "code"), p - 5);
+  near(`${mode} table header`, L(mode, "header"), p - 5);
+  near(`${mode} alternate row`, L(mode, "altRow"), p - 5);
+  near(`${mode} normal row`, L(mode, "row"), p - 2.5);
+  const rowL = L(mode, "row");
+  const differs = rowL !== null && Math.abs(rowL - p) > 0.5;
+  console.log(`${differs ? "PASS" : "FAIL"} ${mode} normal row differs from page`);
+  if (!differs) fails++;
   near(`${mode} sidebar unchanged`, L(mode, "side"), base[mode]);
 }
 near("minimal-dark-black page", L("theme-dark minimal-dark-black", "page"), 0);

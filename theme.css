@@ -285,6 +285,10 @@ body .excalidraw {
 	--background-table-rows: var(--bg2);
 	--background-inset: hsl(from var(--background-primary) h s calc(l - 5));
 	--code-background: var(--background-inset);
+	--background-table-row: hsl(from var(--background-primary) h s calc(l - 2.5));
+	--table-background: var(--background-table-row);
+	--table-header-background: var(--background-inset);
+	--table-row-alt-background: var(--background-inset);
 	--checkbox-color: var(--ax3);
 	--code-normal: var(--tx1);
 	--divider-color: var(--ui1);
