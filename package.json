@@ -2,6 +2,7 @@
     "name": "sample-obsidian-theme",
     "version": "1.0.0",
 	"scripts": {
+		"test": "node test/colour-check.mjs",
 		"version": "node version-bump.mjs && git add manifest.json versions.json"
 	}
 }

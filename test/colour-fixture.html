@@ -1,0 +1,25 @@
+<!doctype html><html><head>
+<style>
+/* Stub of Obsidian app.css defaults the theme relies on */
+body { --code-background: var(--background-primary-alt); --table-background: transparent;
+  --table-header-background: var(--table-background); --table-row-alt-background: var(--table-background); }
+.side { background: var(--background-secondary); }
+.page { background: var(--background-primary); }
+pre { background: var(--code-background); }
+table { background: var(--table-background); }
+th { background: var(--table-header-background); }
+tbody tr:nth-child(odd) { background: var(--table-row-alt-background); }
+</style>
+<link rel="stylesheet" href="../theme.css">
+
+</head><body>
+<div class="side"></div><div class="page"><pre>x</pre><table><thead><tr><th>h</th></tr></thead><tbody><tr><td>a</td></tr><tr><td>b</td></tr></tbody></table></div>
+<script>
+const out = {};
+for (const mode of ["theme-dark", "theme-light", "theme-dark minimal-dark-black"]) {
+  document.body.className = mode;
+  const bg = s => getComputedStyle(document.querySelector(s)).backgroundColor;
+  out[mode] = { side: bg(".side"), page: bg(".page"), code: bg("pre"), header: bg("th"), altRow: bg("tbody tr:nth-child(1)"), row: bg("table") };
+}
+document.body.setAttribute("data-result", JSON.stringify(out));
+</script></body></html>

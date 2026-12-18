@@ -93,3 +93,9 @@ Releasing a new version of your theme is the same as releasing the initial versi
   ```
 
   What's important to note here is: the new version is included as the "key" and the "value" is the minimum version of Obsidian that your theme compatible with. So if the new version of your theme is only compatible with an Insider version of Obsidian, it's important to set this value accordingly. This will prevent users on older versions of Obsidian from updating to the newer version of your theme.
+
+## Colour check
+
+Run `npm test` (or `node test/colour-check.mjs`). It runs headless Chrome on `test/colour-fixture.html` and checks computed page and code colours in dark and light mode. It exits non-zero on failure. No npm install is needed.
+
+Chrome path defaults to `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. Set `CHROME_PATH` to override.
